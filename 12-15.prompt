@@ -1,0 +1,2 @@
+Identify repeated patterns in this code that could be extracted into functions
+or traits to reduce duplication and centralize logic.

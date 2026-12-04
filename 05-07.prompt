@@ -1,0 +1,5 @@
+Design error handling for a command-line tool that processes files, makes
+network requests, and writes output. Use anyhow for error handling. Show
+how to add context at each layer so errors include information about what
+the tool was doing when the error occurred. Show a main() function that
+handles errors with helpful messages.

@@ -1,0 +1,6 @@
+Miri reported this error when running tests:
+
+[Include Miri error output]
+
+Analyze what undefined behavior occurred, why the code violates Rust's
+memory model, and suggest a fix that maintains safety invariants.

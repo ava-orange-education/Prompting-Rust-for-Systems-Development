@@ -1,0 +1,4 @@
+Review the ConfigLoader implementation for security vulnerabilities. Consider
+path traversal in configuration file loading, injection attacks through
+configuration values, denial of service through malformed input, and
+information leakage through error messages.

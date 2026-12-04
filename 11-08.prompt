@@ -1,0 +1,11 @@
+Analyze this iterator chain for performance optimization opportunities. The
+chain processes [data description] and profiling shows it consumes
+[time/percentage]. Here is the code:
+
+[paste iterator chain]
+
+Consider: whether the chain makes multiple passes over data when one would
+suffice, whether intermediate collect() calls create unnecessary allocations,
+whether operations can fuse into a single loop, and whether parallel
+processing with rayon would benefit this workload. Show optimized versions
+with explanations of what changed and why.

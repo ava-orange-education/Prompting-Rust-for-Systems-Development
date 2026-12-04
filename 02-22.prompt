@@ -1,0 +1,5 @@
+Write comprehensive tests for the RateLimiter covering: successful requests
+under the limit, rate limiting when exceeding capacity, token refilling over
+time allowing new requests, multiple different client IDs being tracked
+independently, and cleanup of idle clients. Use tokio's test runtime and
+time manipulation if available, or thread::sleep for timing tests.

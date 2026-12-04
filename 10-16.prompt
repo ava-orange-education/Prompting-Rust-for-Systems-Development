@@ -1,0 +1,9 @@
+Analyze this monolithic service implementation and identify cohesive groups of
+functionality that could become separate modules. Consider:
+
+1. What distinct responsibilities exist in the code?
+2. What dependencies exist between different parts?
+3. Which parts could be tested independently if separated?
+4. What data structures and state are shared across boundaries?
+
+Provide an architectural diagram showing proposed modules and their relationships.

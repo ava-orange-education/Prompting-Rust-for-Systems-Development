@@ -1,0 +1,14 @@
+Implement the CLI interface using clap. The tool should be called
+'cargo-deps' and support these commands:
+
+- analyze: analyze dependencies in the current directory or a
+  specified path
+- conflicts: show only version conflicts
+- tree: display dependency tree
+
+Global flags:
+- --format: output format (human, json, csv)
+- --verbose: detailed output
+- --workspace: analyze entire workspace
+
+The analyze command should be the default when no command is specified.

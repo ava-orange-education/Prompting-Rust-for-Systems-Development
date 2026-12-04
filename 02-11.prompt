@@ -1,0 +1,4 @@
+Create a generic caching wrapper that stores computation results. The cache
+should be generic over the input key and output value types. Use a HashMap
+internally. Include a get_or_compute method that takes a key and a closure
+to compute the value if not cached.

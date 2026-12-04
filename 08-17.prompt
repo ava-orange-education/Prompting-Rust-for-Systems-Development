@@ -1,0 +1,11 @@
+Design a dependency graph data structure that can represent:
+- Multiple versions of the same crate
+- Feature enablement for each dependency edge
+- Whether a dependency is a dev or build dependency
+- Path and git dependencies in addition to crates.io dependencies
+
+The structure should support efficient queries for:
+- Finding all dependents of a given crate
+- Finding all dependencies of a given crate
+- Detecting cycles
+- Finding version conflicts

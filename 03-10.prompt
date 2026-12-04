@@ -1,0 +1,2 @@
+Design an OAuth2 implementation that integrates with our existing auth system,
+using the patterns you see in the codebase.

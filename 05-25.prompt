@@ -1,0 +1,4 @@
+This function returns String but sometimes the value is static (does not
+require allocation) and sometimes loaded from a file (requires allocation).
+Suggest how to restructure the return type to avoid allocation in the
+static case while supporting the dynamic case.

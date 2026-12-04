@@ -1,0 +1,5 @@
+Refactor the CLI structure so that command-specific options appear
+with their commands rather than at the top level. The analyze command
+should have path and workspace flags. The conflicts command should
+add a --severity flag. The tree command should add a --depth flag
+for limiting output depth.

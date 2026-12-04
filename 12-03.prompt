@@ -1,0 +1,4 @@
+Review this authentication function for security issues. Consider: timing
+attacks in comparison operations, integer overflow in expiration calculations,
+panic conditions that might crash the service, information leakage through
+error messages, and improper validation of user input.

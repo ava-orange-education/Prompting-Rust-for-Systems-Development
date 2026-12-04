@@ -1,0 +1,4 @@
+Read the Java implementation of ApiVersionsResponse in
+local-only/kafka/src/main/java/.../ApiVersionsResponse.java.
+Compare it with our Rust implementation in src/protocol/api_versions.rs.
+Focus on how version 3 handles the throttle_time_ms field.

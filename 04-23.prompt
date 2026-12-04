@@ -1,0 +1,5 @@
+The iterator approach also fails because we're borrowing parser mutably
+and trying to return references into it. This seems like a fundamental
+design issue. Suggest a restructuring that separates the input buffer
+from the parsing state, allowing tokens to reference the buffer with a
+lifetime independent of the parser's mutable state.

@@ -1,0 +1,3 @@
+A user reports that the parser panics when input contains Unicode characters
+outside the Basic Multilingual Plane. Write a test that reproduces this
+failure.

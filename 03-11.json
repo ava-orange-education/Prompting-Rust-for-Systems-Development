@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "crates-io": {
+      "command": "/usr/local/bin/mcp-crates-io",
+      "args": [],
+      "env": {}
+    }
+  }
+}

@@ -1,0 +1,8 @@
+I've implemented rate limiting for our API using Redis-backed
+middleware. Here's the final code: [links to merged PRs]
+
+Review this implementation for:
+- Security issues (can clients bypass limits?)
+- Edge cases (what happens if Redis is unavailable?)
+- Operational concerns (how do we adjust limits in production?)
+- Testing gaps (what scenarios might not be covered?)

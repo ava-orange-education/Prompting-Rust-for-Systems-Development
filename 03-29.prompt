@@ -1,0 +1,2 @@
+Let's try this differently. Extract token validation into a separate file first,
+then we'll update imports one file at a time.

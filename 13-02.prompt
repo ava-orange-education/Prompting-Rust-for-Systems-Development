@@ -1,0 +1,3 @@
+Implement error handling for this module following the patterns in
+~/rust-guidelines.txt. Our specific requirement is that all errors include
+request IDs for debugging. Here is the code: [...]

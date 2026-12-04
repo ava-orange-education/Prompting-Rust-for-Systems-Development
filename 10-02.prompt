@@ -1,0 +1,4 @@
+The DependencyAnalyzer struct currently contains both analysis logic and
+output formatting code. What are the architectural implications of this
+coupling? Consider maintainability, testing, and future extension scenarios
+where we might support additional output formats.

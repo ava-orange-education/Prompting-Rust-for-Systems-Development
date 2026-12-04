@@ -1,0 +1,11 @@
+Generate a comprehensive README.md for this project. Include:
+- Project overview and motivation
+- Installation instructions for different methods (cargo install,
+  building from source)
+- Usage examples showing each command
+- Output format examples
+- Configuration options
+- Contributing guidelines
+- License information
+
+Make the examples realistic and runnable.

@@ -1,0 +1,17 @@
+{
+  "name": "Rust Plugins Marketplace",
+  "plugins": [
+    {
+      "name": "rust-testing-suite",
+      "description": "Comprehensive testing workflow for Rust projects",
+      "repository": "https://github.com/user/rust-testing-plugin",
+      "version": "2.0.1"
+    },
+    {
+      "name": "cargo-automation",
+      "description": "Automated cargo workflows and dependency management",
+      "repository": "https://github.com/user/cargo-plugin",
+      "version": "1.5.0"
+    }
+  ]
+}

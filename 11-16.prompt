@@ -1,0 +1,7 @@
+My parsing function shows significant time spent in allocation functions
+according to profiling. Here is the implementation:
+
+[paste code]
+
+The input contains thousands of records. Can you suggest ways to reduce
+allocations while maintaining correctness?

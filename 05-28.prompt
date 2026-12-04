@@ -1,0 +1,6 @@
+Design a result-caching API with these requirements: caches results of
+expensive computations keyed by input values, prevents redundant computation,
+uses type states to enforce that cache size limit is configured before use,
+provides generic functionality over key and value types, includes comprehensive
+error handling for cache operations, and exposes cache statistics (hits,
+misses, evictions). Show the type design with a complete usage example.

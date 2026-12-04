@@ -1,0 +1,3 @@
+Review this refactored parser design. Check: are lifetimes correct, is
+the iterator implementation sound, are there edge cases in the parsing
+logic, and is the API ergonomic? Suggest any improvements.

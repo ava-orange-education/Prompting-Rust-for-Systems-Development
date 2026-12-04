@@ -1,0 +1,5 @@
+I have three implementations of a record parser with different optimization
+strategies. I want to benchmark them to determine which is fastest for typical
+inputs. The input is CSV data with 50 fields per record and files ranging from
+1,000 to 100,000 records. Can you help me design a Criterion benchmark suite
+that fairly compares these implementations?

@@ -1,0 +1,4 @@
+Remove the unnecessary Clone derive from TokenBucket. Also, optimize
+check_and_consume to avoid allocating a String for client_id on every
+call. Consider using the entry API with a borrowed key rather than
+converting to String immediately.

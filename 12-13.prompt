@@ -1,0 +1,4 @@
+Review this implementation for maintainability. Identify areas where future
+modifications might be difficult, where coupling between components could
+cause problems, where magic numbers or hard-coded values should be extracted
+to configuration, and where additional documentation would prevent confusion.

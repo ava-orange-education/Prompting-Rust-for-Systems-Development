@@ -1,0 +1,19 @@
+I want to build a CLI tool that analyzes Rust project dependencies.
+The tool should parse Cargo.toml files, identify all dependencies
+including transitive ones, detect version conflicts, and output
+results in multiple formats (human-readable, JSON, CSV).
+
+The tool needs to handle:
+- Single crate projects
+- Workspace projects with multiple crates
+- Path dependencies and git dependencies
+- Optional dependencies and feature-gated dependencies
+
+For the architecture, I am considering:
+- clap for CLI argument parsing
+- Standard synchronous I/O (no async needed for file operations)
+- Custom error types using thiserror
+- A graph structure for dependency representation
+
+What do you think about this approach? Are there architectural
+decisions I should reconsider?

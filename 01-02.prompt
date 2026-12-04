@@ -1,0 +1,5 @@
+I need a configuration loader for a service. The config file is TOML and
+includes server address (string, must be valid IP:port), max connections
+(u32, must be between 1 and 10000), timeout seconds (u64), and log level
+(enum: Debug, Info, Warn, Error). Create the config struct, a comprehensive
+error type, the loader function, and unit tests.

@@ -1,0 +1,3 @@
+The macro currently generates [paste expansion] but I need it to generate
+[paste desired expansion] for this input [paste test struct]. Here's the
+current implementation [paste macro code]. What needs to change?

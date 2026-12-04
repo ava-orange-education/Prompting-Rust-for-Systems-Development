@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "crates-io": {
+      "command": "/usr/local/bin/mcp-crates-io",
+      "args": []
+    },
+    "postgres": {
+      "command": "/usr/local/bin/mcp-postgres",
+      "args": ["--database", "development"],
+      "env": {
+        "DATABASE_URL": "postgres://localhost/myapp_dev"
+      }
+    },
+    "rust-analyzer": {
+      "command": "/usr/local/bin/mcp-rust-analyzer",
+      "args": ["--workspace", "${PROJECT_ROOT}"]
+    }
+  }
+}

@@ -1,0 +1,2 @@
+I need to add caching for database queries. The cache should use Redis, respect
+TTL settings from configuration, and work with our existing query trait.

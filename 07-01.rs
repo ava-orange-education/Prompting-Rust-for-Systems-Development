@@ -1,0 +1,5 @@
+let config = hashmap! {
+    "debug" => true,
+    "port" => 8080,
+    "host" => "localhost"
+};

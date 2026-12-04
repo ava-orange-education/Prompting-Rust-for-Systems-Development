@@ -1,0 +1,10 @@
+This C code parses binary protocol packets using pointer casts. Design
+a safe Rust implementation that:
+- Uses byte slice operations instead of pointer casts
+- Validates buffer length before accessing fields
+- Returns Result types for parse failures
+- Uses Rust's zero-copy parsing techniques where possible
+- Documents which invariants the unsafe C code assumed but did not check
+
+Show the safe Rust implementation and explain how it prevents the
+memory safety issues present in the C version.

@@ -1,0 +1,4 @@
+This macro [paste code] receives this input [paste input] and generates
+this expansion [paste expansion]. The expansion compiles but produces
+this behavior [describe problem] instead of the expected behavior
+[describe expectation]. What's wrong?

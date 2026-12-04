@@ -1,0 +1,4 @@
+process_record: 35% (1.2s)
+  validate_fields: 15% (520ms)
+  transform_data: 12% (420ms)
+  allocate_result: 8% (280ms)

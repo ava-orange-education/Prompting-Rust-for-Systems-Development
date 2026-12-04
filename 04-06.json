@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "borrow-checker-helper": {
+      "event": "user-prompt-submit",
+      "command": "cargo check --message-format=short 2>&1 | grep -A 10 'borrow'",
+      "inject": true,
+      "display": "inline"
+    }
+  }
+}

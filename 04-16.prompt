@@ -1,0 +1,10 @@
+This function needs to return a reference, and I'm getting lifetime errors.
+Analyze whether lifetime parameters solve this (if output references input
+data) or whether I should restructure to return owned data (if output is
+created inside the function). Show both versions and explain which is
+correct for this situation:
+
+fn process(input: &str) -> ??? {
+    let result = format!("processed: {}", input);
+    // Want to return something referencing result
+}

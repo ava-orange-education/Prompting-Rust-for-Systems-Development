@@ -1,0 +1,15 @@
+rules:
+  - name: "error-handling-patterns"
+    prompt_template: |
+      Review this Rust code against the Microsoft Pragmatic Rust Guidelines
+      section on error handling (see ~/rust-guidelines.txt).
+
+      Our project requirements:
+      - All errors must include request context
+      - Database errors should be retried with exponential backoff
+      - User-facing errors need localized messages
+
+      Check whether the code follows guideline patterns while meeting
+      our specific requirements. Cite relevant guideline sections.
+    severity: Warning
+    file_patterns: ["src/**/*.rs"]

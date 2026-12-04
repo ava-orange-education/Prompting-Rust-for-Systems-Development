@@ -1,0 +1,6 @@
+I'm designing error handling for {description of module}. Help me decide
+between structured errors (specific error enum with thiserror) and opaque
+errors (anyhow::Error). Consider: will callers need to match on specific
+error types, is this a library or application, how many different error
+types exist, and will errors need to compose across module boundaries?
+Recommend an approach with reasoning.

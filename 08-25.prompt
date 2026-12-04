@@ -1,0 +1,6 @@
+Create helper functions for integration tests that generate temporary
+project directories with Cargo.toml files. The helpers should support:
+- Creating single-crate projects with specified dependencies
+- Creating workspace projects with multiple members
+- Adding path dependencies between projects
+- Creating manifests with invalid TOML to test error handling

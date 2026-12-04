@@ -1,0 +1,7 @@
+parse: 100%
+  parse_value: 95%
+    parse_string: 45%
+      String::push: 38%
+    parse_object: 30%
+      HashMap::insert: 18%
+    parse_array: 15%

@@ -1,0 +1,21 @@
+name: create-error-type
+description: Creates a comprehensive error type with full trait implementations
+template: |
+  Create an error type for {module_name} that handles these error cases:
+  {error_cases}
+
+  Requirements:
+  - Use thiserror for trait derivation
+  - Each variant should have appropriate context fields
+  - Implement Display with user-friendly messages
+  - Add From conversions for underlying error types
+  - Ensure the error composes with parent error types: {parent_errors}
+  - Include source() implementations where errors wrap other errors
+
+  Follow this project's error naming convention: {error_suffix}
+
+parameters:
+  - module_name: "The module this error belongs to"
+  - error_cases: "List of error scenarios to handle"
+  - parent_errors: "Error types this might be converted to"
+  - error_suffix: "Error or Err, based on project convention"

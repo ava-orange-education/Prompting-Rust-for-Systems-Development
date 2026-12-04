@@ -1,0 +1,3 @@
+Review error messages in this module. Ensure they explain the problem clearly,
+provide context about what operation was attempted, and suggest what the user
+should do to fix the issue.

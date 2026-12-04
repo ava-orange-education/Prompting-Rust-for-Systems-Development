@@ -1,0 +1,8 @@
+This is 6502 assembly from a 1980s program. Analyze it and explain:
+
+1. What algorithm does this implement?
+2. Walk through the register usage (A, X, Y) and explain each register's role
+3. Explain the memory addressing modes used (DATA,Y and DATA-1,Y)
+4. What are the loop invariants at OUTER and INNER?
+5. Why does this code use PHA/PLA (push/pull accumulator)?
+6. What would an equivalent Rust implementation look like?

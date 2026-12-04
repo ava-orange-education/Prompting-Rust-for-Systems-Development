@@ -1,0 +1,5 @@
+This code clones each item before processing because process_item takes
+ownership. Suggest restructurings that eliminate the clones. Consider:
+changing process_item to borrow, using iter().map(), processing in
+parallel if items are independent, or restructuring the data flow to
+take owned items from the start.

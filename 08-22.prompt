@@ -1,0 +1,8 @@
+Create a JSON formatter that produces a clean, minimal structure.
+Instead of serializing the internal graph representation, create
+a custom JSON structure that contains:
+- A list of crates with their versions
+- A list of dependency relationships
+- A list of detected conflicts
+
+Make the JSON easy to consume by other tools.

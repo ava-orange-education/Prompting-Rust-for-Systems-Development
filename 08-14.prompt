@@ -1,0 +1,10 @@
+Design a custom error type hierarchy for this tool using thiserror.
+The error types should cover:
+- File system errors (file not found, permission denied)
+- Parse errors (invalid TOML, missing required fields)
+- Workspace errors (invalid glob patterns, missing members)
+- Dependency errors (circular dependencies, unresolvable versions)
+
+Each error should provide context about what operation was being
+attempted when the error occurred. Include the relevant paths,
+crate names, or version requirements in the error message.

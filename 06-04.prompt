@@ -1,0 +1,5 @@
+Generate Rust FFI bindings for this C header. Create a module with
+extern "C" function declarations and type definitions. Include safety
+comments documenting what each function expects.
+
+[Include C header here]

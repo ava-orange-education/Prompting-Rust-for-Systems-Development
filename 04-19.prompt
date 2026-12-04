@@ -1,0 +1,5 @@
+This parser returns &str tokens that reference the internal input string.
+When I try to collect tokens, I get a lifetime error because the parser
+is dropped before tokens are returned. Explain why this design creates
+the error, what lifetime relationship would need to exist for it to work,
+and whether that relationship is expressible.

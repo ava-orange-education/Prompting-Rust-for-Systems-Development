@@ -1,0 +1,4 @@
+Implement Iterator for our TokenStream type, where Item is Token. The iterator
+should lazily tokenize the input string, advancing through it character by
+character and yielding tokens as they are recognized. Handle whitespace by
+skipping it. The internal state needs to track position and remaining input.

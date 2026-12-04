@@ -1,0 +1,2 @@
+The cache key is currently hardcoded to String. Generalize to allow any
+hashable key type. Show the updated design and explain the trait bounds.

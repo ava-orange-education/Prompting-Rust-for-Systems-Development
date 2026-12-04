@@ -1,0 +1,9 @@
+Review this unsafe code for correctness. For each unsafe block, verify:
+1. Pointer validity: Are all pointers non-null, aligned, and within valid allocations?
+2. Initialization: Is the memory being accessed initialized?
+3. Aliasing: Do references follow Rust's aliasing rules?
+4. Lifetime validity: Do any references outlive the data they point to?
+5. Trait safety contracts: Are unsafe trait implementations upholding their documented invariants?
+6. Concurrency safety: If this type is Send/Sync, is concurrent access properly synchronized?
+
+For any potential issues, explain what could go wrong and suggest corrections.

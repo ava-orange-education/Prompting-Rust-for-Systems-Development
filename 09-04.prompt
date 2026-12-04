@@ -1,0 +1,2 @@
+Translate the function in local-only/src/parser.c to Rust, adapting it
+to our error handling patterns.

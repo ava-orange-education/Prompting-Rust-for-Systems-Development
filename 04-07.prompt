@@ -1,0 +1,4 @@
+Use Explore subagent: Analyze the borrowing relationships in the request
+handling code. Show me how AppState, DbConnection, and UserSession are
+borrowed across handler functions. Identify any patterns that commonly
+cause borrow checker errors and suggest architectural improvements.

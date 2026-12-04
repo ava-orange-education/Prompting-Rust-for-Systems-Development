@@ -1,0 +1,4 @@
+Write an async function that queries users from PostgreSQL using sqlx. The
+function should accept a sqlx::PgPool reference and an email string slice,
+return Result with our application's DbError type, and return Option of User
+since the email might not exist. The User type is defined in crate::models::User.

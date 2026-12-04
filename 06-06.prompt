@@ -1,0 +1,7 @@
+Create a safe Rust wrapper around these FFI functions. The wrapper should:
+- Use RAII to ensure compressor_destroy is called when the wrapper is dropped
+- Provide a safe compress method that returns Result
+- Take input as &[u8] and return Vec<u8> or write to a provided buffer
+- Convert C error codes to Rust error types
+- Use appropriate Rust idioms for buffer management
+- Document any remaining safety requirements for the public API

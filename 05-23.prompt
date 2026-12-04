@@ -1,0 +1,8 @@
+Analyze the String usage in this code and determine whether String, &str,
+or Cow<str> is most appropriate for each case. Consider: whether the
+function modifies the string, whether the string outlives the function
+call, API ergonomics for callers, and memory allocation patterns. Provide
+specific recommendations for each string parameter and return type with
+reasoning. Here is the code:
+
+[paste relevant functions]

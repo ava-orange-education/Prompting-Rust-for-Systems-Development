@@ -1,0 +1,4 @@
+Implement the conflict detection logic to make these tests pass. The
+implementation should compare resolved dependency versions across all
+workspace members and identify cases where different major versions
+are required.

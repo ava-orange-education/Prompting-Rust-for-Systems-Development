@@ -1,0 +1,4 @@
+I ran cargo-audit and received the following advisory for the `time` crate
+(copy the advisory output). Explain the vulnerability, assess whether our
+usage is affected, and recommend whether to update the dependency or if
+workarounds exist.

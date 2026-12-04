@@ -1,0 +1,4 @@
+Optimize this JSON serialization code for reduced allocations. Profiling shows
+it allocates a new String for each field. The function currently returns
+String but could return Vec for raw bytes. The API is internal so return type
+can change. Preserve the exact JSON output format.

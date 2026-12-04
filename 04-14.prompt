@@ -1,0 +1,4 @@
+Explain the lifetime constraints in this code. Show me: which data owns
+which other data, where references are created, where they are used, and
+what the compiler thinks their lifetimes are. Then identify the specific
+constraint that is violated and why.

@@ -1,0 +1,10 @@
+Review this struct for memory layout optimization. The struct is used in
+[context] where [access patterns]. Profiling shows [performance
+characteristics]. Consider field reordering to minimize padding, packing
+strategies if appropriate, separating hot and cold fields if some are
+accessed much more frequently, and alignment requirements for SIMD operations
+if applicable. Here is the struct:
+
+[paste struct definition]
+
+Show the optimized layout with size comparisons and explain the trade-offs.

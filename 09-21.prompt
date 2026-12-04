@@ -1,0 +1,11 @@
+Analyze this legacy code and categorize its behaviors into:
+
+1. Essential: Behaviors that appear to be core requirements based on
+   how they are tested, documented, or depended upon
+2. Incidental: Behaviors that seem to emerge from implementation choices
+   rather than requirements (performance hacks, workarounds)
+3. Suspicious: Behaviors that might be bugs but could also be undocumented
+   features (unusual edge case handling, inconsistent state management)
+
+For each behavior, explain your reasoning and suggest how to verify
+whether it should be preserved in the port.

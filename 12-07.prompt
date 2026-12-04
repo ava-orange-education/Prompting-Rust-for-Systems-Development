@@ -1,0 +1,4 @@
+Review this unsafe block. Verify that: pointers are valid and properly aligned,
+borrowed references do not alias mutably, lifetimes are correct, and no
+undefined behavior can occur. Document the safety invariants that must hold
+for this code to be sound.

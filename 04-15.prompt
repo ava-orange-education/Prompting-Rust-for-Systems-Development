@@ -1,0 +1,5 @@
+Given these lifetime constraints, suggest three refactoring approaches:
+returning owned data, restructuring to accept storage from the caller,
+and using lifetime parameters to express the actual relationships. For
+each, show the refactored code and explain when that approach is most
+appropriate.

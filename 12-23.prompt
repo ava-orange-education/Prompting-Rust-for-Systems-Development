@@ -1,0 +1,4 @@
+Add property-based tests using proptest that verify: any configuration that
+round-trips through serialization and deserialization preserves values,
+timeout values are always positive durations, and host strings contain no
+control characters.

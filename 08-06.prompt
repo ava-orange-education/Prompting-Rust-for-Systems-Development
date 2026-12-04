@@ -1,0 +1,6 @@
+Improve the help text for each command. Explain not just what the
+command does but when you would use it. The analyze command should
+explain that it provides comprehensive dependency information. The
+conflicts command should explain that it filters to show only problems.
+The tree command should explain that it visualizes dependency
+relationships.

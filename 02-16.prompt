@@ -1,0 +1,3 @@
+The mutex lock uses unwrap which panics on poison. Change check_and_consume
+to handle poison errors by including a new error variant PoisonError that
+wraps the poison error details. This way callers can handle mutex poisoning.

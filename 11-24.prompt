@@ -1,0 +1,11 @@
+Analyze the data flow in this code and identify opportunities for zero-copy
+optimization. The code processes [description of data]. Profiling shows
+[percentage] time spent in memory operations. Consider: eliminating
+intermediate buffers, using slices instead of owned vectors, memory mapping
+for file operations, and streaming processing instead of batch loading. Here
+is the code:
+
+[paste relevant functions]
+
+Show optimized versions that reduce or eliminate copying, with explanations
+of safety considerations and API changes.

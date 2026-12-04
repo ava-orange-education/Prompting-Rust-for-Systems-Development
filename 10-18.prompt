@@ -1,0 +1,10 @@
+Create a detailed refactoring plan to separate the monolithic service into the
+proposed modules. The plan should:
+
+1. Define each step of the refactoring
+2. Ensure the code compiles after each step
+3. Identify what can be tested independently after each step
+4. Handle shared state and global variables
+5. Preserve existing behavior throughout
+
+Order steps to minimize risk and maintain working code.

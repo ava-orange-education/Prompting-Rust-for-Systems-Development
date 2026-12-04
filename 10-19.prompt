@@ -1,0 +1,10 @@
+Implement step 1 of the refactoring plan: Extract database types and trait
+definitions to a new database module.
+
+Create src/database.rs with:
+- The Database trait defining all database operations
+- Shared types for entities (User, Session, etc.)
+- Error types specific to database operations
+
+Update the monolith to implement the Database trait while maintaining all existing
+functionality. Ensure the code compiles and all tests pass.

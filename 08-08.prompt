@@ -1,0 +1,9 @@
+Implement a function that parses a Cargo.toml file and returns a
+structure representing the manifest. Use the toml crate for parsing.
+The structure should capture:
+- Package metadata (name, version)
+- Dependencies with version requirements
+- Dev dependencies
+- Build dependencies
+
+Handle errors if the file does not exist or contains invalid TOML.

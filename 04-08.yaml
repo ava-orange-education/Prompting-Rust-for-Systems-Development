@@ -1,0 +1,18 @@
+name: split-struct-for-borrowing
+description: Splits a struct into multiple components that can be borrowed independently
+template: |
+  The struct {struct_name} has fields {field_list} and I'm getting borrow checker errors when trying to use multiple fields simultaneously.
+
+  Refactor this struct into separate components that can be borrowed independently:
+  - Identify which fields are logically grouped
+  - Create separate structs for each group
+  - Update methods to accept the necessary components as parameters
+  - Show the refactored code with usage examples
+
+  Original struct:
+  {original_code}
+
+parameters:
+  - struct_name: "Name of struct to refactor"
+  - field_list: "List of fields that need independent borrowing"
+  - original_code: "The current struct definition and methods"

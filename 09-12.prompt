@@ -1,0 +1,3 @@
+Generate test cases that would verify or refute your analysis. Create
+C code that calls this function with various inputs and expected outputs
+based on your interpretation of what it does.

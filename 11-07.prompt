@@ -1,0 +1,5 @@
+I need to optimize both `contains` (called frequently) and iteration over all
+items (called less frequently but still significant in profiling). The `Vec`
+gives fast iteration but slow lookups. The `HashSet` gives fast lookups but
+slower iteration. Can you analyze which optimization provides the greatest
+overall improvement, or suggest a hybrid approach?

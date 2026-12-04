@@ -1,0 +1,6 @@
+I have an API for building database queries that requires calling select()
+before executing the query, but callers sometimes forget and call execute()
+directly causing panics. Design a type-state API that makes it impossible
+to execute a query before specifying what to select. Use phantom types to
+track state. Show the types, the methods available in each state, and
+usage examples that compile and examples that don't compile.

@@ -1,0 +1,4 @@
+The parser panics on certain Unicode input. Generate several test cases with
+various Unicode characters, including surrogate pairs, characters from
+different planes, and combining marks, to determine the precise failure
+condition.

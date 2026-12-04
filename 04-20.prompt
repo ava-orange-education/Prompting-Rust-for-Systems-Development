@@ -1,0 +1,5 @@
+Given this lifetime constraint, suggest three approaches: returning owned
+tokens (String instead of &str), restructuring to accept a parser reference
+that outlives the call, and using a different design like iterators. Show
+code for each approach and explain trade-offs regarding allocations, API
+ergonomics, and complexity.

@@ -1,0 +1,8 @@
+Generate a test suite for this unsafe code that exercises:
+- Normal operation with various input sizes
+- Edge cases: empty inputs, maximum capacity, single element
+- Repeated operations: filling and draining multiple times
+- Drop behavior: verify cleanup happens correctly
+- Property-based tests with quickcheck or proptest that verify invariants
+
+Structure tests to be compatible with Miri for detecting undefined behavior.

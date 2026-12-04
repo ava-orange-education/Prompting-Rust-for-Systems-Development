@@ -1,0 +1,5 @@
+I have a function that receives &Config and needs to use the database_url
+field. The error says 'cannot move out of borrowed content'. I need this
+value for creating a database connection. Suggest approaches that either
+avoid the move or restructure ownership. Show both solutions that clone
+and solutions that use references, explaining when each is appropriate.

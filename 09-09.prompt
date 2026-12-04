@@ -1,0 +1,8 @@
+This Java code uses inheritance to provide sync and async variants of
+an HTTP client. Analyze:
+- Why inheritance was chosen in Java
+- What problems it solves (code reuse, polymorphism, extensibility)
+- How Rust's features (enums, traits, async/await) provide alternative
+  solutions to these problems
+- What a Rust-idiomatic design would look like that achieves the same
+  goals without inheritance

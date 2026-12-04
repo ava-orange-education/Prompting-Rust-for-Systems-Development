@@ -1,0 +1,3 @@
+Review these calculations for potential integer overflow or underflow. Identify
+operations where overflow could occur and suggest either overflow-checked
+alternatives or justification for why overflow is impossible.

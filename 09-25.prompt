@@ -1,0 +1,4 @@
+Analyze how Kafka's FetchResponse is serialized in Java. Document the
+byte layout, version-specific fields, and any special handling for
+different consumer configurations. Then review our Rust implementation
+and identify any discrepancies.

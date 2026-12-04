@@ -1,0 +1,6 @@
+Write an async function that fetches data from multiple URLs concurrently
+using reqwest. Accept a slice of URL strings and return a Vec of results,
+where each result is either the response body as a String or an error. Use
+tokio::spawn to fetch all URLs concurrently with a maximum of 10 concurrent
+requests. Include timeout handling (5 seconds per request) and proper error
+conversion.

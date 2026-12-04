@@ -1,0 +1,3 @@
+I fixed a Unicode handling bug in the parser's tokenizer. Review the rest of
+the parser for similar issues where character operations might fail on
+non-ASCII input.

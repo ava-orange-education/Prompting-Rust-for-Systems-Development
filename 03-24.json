@@ -1,0 +1,11 @@
+{
+  "plugins": {
+    "rust-analyzer": {
+      "path": "/usr/local/bin/claude-rust-analyzer-plugin",
+      "config": {
+        "workspace_root": "${PROJECT_ROOT}",
+        "features": ["find_references", "goto_definition", "show_type"]
+      }
+    }
+  }
+}

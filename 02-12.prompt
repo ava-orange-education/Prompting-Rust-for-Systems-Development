@@ -1,0 +1,1 @@
+Add trait bounds requiring K: Clone + Hash and V: Clone.

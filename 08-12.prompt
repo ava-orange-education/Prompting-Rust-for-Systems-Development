@@ -1,0 +1,5 @@
+Implement workspace member resolution. Given a workspace root
+manifest, expand the member glob patterns to find all member
+crate directories. Parse each member's Cargo.toml and return
+a collection of all member manifests. Handle the exclude patterns
+that filter out directories matching certain patterns.

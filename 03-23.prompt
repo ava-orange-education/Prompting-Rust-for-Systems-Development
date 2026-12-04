@@ -1,0 +1,3 @@
+create-error-type module_name=database error_cases='connection failure, query
+execution error, transaction conflict' parent_errors='AppError'
+error_suffix='Error'

@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "jq -r '.prompt' | grep -qi expand && cargo expand --lib 2>&1 | head -100"
+          }
+        ]
+      }
+    ]
+  }
+}

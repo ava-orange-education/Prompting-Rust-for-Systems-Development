@@ -1,0 +1,4 @@
+I'm designing a trait for data transformation. Each transformer has one
+input type and one output type. Should I use associated types or generic
+parameters? Show examples of both approaches and explain when each is
+appropriate.

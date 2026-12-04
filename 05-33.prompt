@@ -1,0 +1,4 @@
+The eviction strategy is naive (removes first key, which is arbitrary
+for HashMap). Design a better eviction policy. Consider LRU (least
+recently used) which requires tracking access order. Show how to add
+LRU eviction while keeping the API unchanged.

@@ -1,0 +1,4 @@
+Design an implementation for role-based access control. Users have roles, roles
+have permissions, and API endpoints check permissions before executing. The
+implementation should integrate with our existing User model and authentication
+middleware.

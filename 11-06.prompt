@@ -1,0 +1,8 @@
+My `ItemStore::contains` method shows up as a hotspot in profiling, consuming
+30% of execution time. The store contains approximately 50,000 items and
+`contains` is called frequently. Here is the current implementation:
+
+[paste code]
+
+Can you suggest algorithmic improvements? The items are unique strings and
+insertion order does not matter.

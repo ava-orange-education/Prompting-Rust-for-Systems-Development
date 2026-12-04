@@ -1,0 +1,4 @@
+I am adding a feature that allows users to configure output format through a
+command-line flag. Write tests verifying that the flag accepts valid formats,
+rejects invalid formats with helpful errors, defaults to a sensible format
+when not specified, and that the output respects the specified format.

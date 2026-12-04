@@ -1,0 +1,8 @@
+Design a configuration API with these requirements: configurations load
+from TOML files, support environment variable overrides for sensitive
+values, include validation that runs before the config is used, provide
+typed access to nested configuration sections, and allow default values
+when configuration is missing. The API should make invalid configurations
+unrepresentable where possible and use the type system to enforce that
+validated configurations cannot be used before validation runs. Show the
+type design with a usage example.

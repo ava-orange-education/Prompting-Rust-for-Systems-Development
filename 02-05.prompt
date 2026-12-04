@@ -1,0 +1,5 @@
+Implement the Display trait for our AppError enum. Each error variant should
+produce a user-friendly message that explains what went wrong and includes
+relevant context. The error variants are: IoError contains std::io::Error,
+ParseError contains a message string, ValidationError contains field name and
+reason, and DatabaseError wraps sqlx::Error.

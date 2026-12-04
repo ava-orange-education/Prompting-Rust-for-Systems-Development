@@ -1,0 +1,5 @@
+The rate limiting middleware adds 5ms to request latency. Here's
+the profiling data: [flame graph excerpt]
+
+Suggest optimizations. The added latency is acceptable but we'd
+like to reduce it if possible without compromising correctness.

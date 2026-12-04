@@ -1,0 +1,16 @@
+We need to add rate limiting to our REST API. Requirements:
+- Different rate limits per customer tier (free, pro, enterprise)
+- Configurable limits that can be adjusted without redeployment
+- Clear error responses when limits are exceeded
+- Metrics for monitoring limit hits
+
+Our current architecture:
+- Actix-web for HTTP handling
+- PostgreSQL for persistent storage
+- Redis available for caching
+- Middleware pattern for cross-cutting concerns like authentication
+- Prometheus metrics throughout
+
+Propose two or three architectural approaches for implementing
+this feature. For each approach, explain the structure, where it
+fits in our existing architecture, and the trade-offs.

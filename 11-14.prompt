@@ -1,0 +1,9 @@
+I wrote two versions of a filtering and mapping operation: one using iterator
+chains and one using a for loop. When I examine the assembly with
+`cargo-show-asm`, I see different output. Here is the assembly for both
+versions:
+
+[paste assembly]
+
+Can you analyze why the iterator version generates different code and whether
+there is a performance difference?

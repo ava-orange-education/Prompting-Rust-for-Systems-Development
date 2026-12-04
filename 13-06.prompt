@@ -1,0 +1,18 @@
+Analyze this pull request and generate a description that includes:
+
+1. A one-sentence summary of what this PR accomplishes
+2. The motivation (why this change is needed)
+3. The approach taken (how the change works)
+4. Testing notes (what reviewers should test)
+5. Potential risks or areas requiring careful review
+
+Commit messages:
+[commit messages]
+
+Changed files:
+[file list]
+
+Diff:
+[diff]
+
+Write the description in our standard format (see previous PRs for examples).

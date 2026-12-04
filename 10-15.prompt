@@ -1,0 +1,11 @@
+Review this pull request for architectural issues:
+
+The change adds DOT format output support. Consider:
+
+1. Does the new formatter follow the same patterns as existing formatters?
+2. Are dependencies appropriate, or does the change introduce new coupling?
+3. Does error handling remain consistent with the rest of the codebase?
+4. Are there opportunities to extract reusable abstractions?
+5. Does the change maintain separation between analysis and formatting?
+
+Provide specific observations with line numbers where relevant.

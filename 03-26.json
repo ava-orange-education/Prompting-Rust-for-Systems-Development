@@ -1,0 +1,21 @@
+{
+  "name": "rust-workflow",
+  "version": "1.0.0",
+  "description": "Rust development workflow with testing and benchmarking",
+  "author": "Your Name",
+  "commands": ["./commands/*.md"],
+  "agents": ["./agents/*.md"],
+  "mcpServers": {
+    "crates-io": {
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-crates-io"],
+      "env": {
+        "API_KEY": "${CRATES_IO_TOKEN}"
+      }
+    }
+  },
+  "hooks": "./hooks.json",
+  "dependencies": {
+    "base-rust-tools": "^1.0.0"
+  }
+}

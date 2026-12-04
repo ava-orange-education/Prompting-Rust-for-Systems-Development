@@ -1,0 +1,2 @@
+The cache needs to be thread-safe because it will be shared across async
+tasks. Use Arc and Mutex instead of RefCell.

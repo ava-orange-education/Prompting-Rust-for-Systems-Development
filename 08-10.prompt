@@ -1,0 +1,4 @@
+The manifest parsing fails on real Cargo.toml files because they
+contain fields we don't capture. Modify the structures to ignore
+unknown fields while still capturing the ones we need. Add fields
+for workspace configuration and target-specific dependencies.

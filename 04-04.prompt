@@ -1,0 +1,7 @@
+This function returns a reference to data created inside the function,
+and the compiler says 'borrowed value does not live long enough'. I
+understand the returned reference would be dangling because the data
+is dropped when the function ends. Show me three ways to restructure
+this: returning owned data, using a static lifetime if appropriate,
+and restructuring to accept the storage location as a parameter.
+Explain which approach is most idiomatic for this situation.

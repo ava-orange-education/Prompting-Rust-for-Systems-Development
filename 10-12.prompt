@@ -1,0 +1,24 @@
+Write an architectural decision record for introducing the AnalysisResult trait.
+
+Context: Formatters originally depended directly on DependencyGraph internals,
+creating tight coupling between analysis and output formatting. Adding new
+formatters required detailed knowledge of graph structure. Testing was difficult
+because mocks needed to replicate the full graph implementation.
+
+Decision: We introduced the AnalysisResult trait that abstracts the interface
+between analysis and formatting. The trait provides methods for accessing
+dependencies, metadata, and analysis results without exposing internal structure.
+
+Alternatives considered:
+1. Keep direct dependencies: Simple but maintains tight coupling
+2. Visitor pattern: Very flexible but significantly more complex to implement
+3. Trait abstraction: Balanced solution providing decoupling without excessive complexity
+
+Consequences: The trait adds indirection and uses trait objects for iterators.
+Testing becomes easier with mock implementations. New analysis types can be added
+without modifying formatters. Some performance cost from trait objects, measured
+at less than 5% overhead in benchmarks.
+
+Status: Accepted
+
+Format the ADR using markdown with appropriate sections.

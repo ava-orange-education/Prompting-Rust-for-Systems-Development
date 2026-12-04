@@ -1,0 +1,4 @@
+The current error type only handles computation failures. Add variants
+for cache-level errors: eviction failures if the eviction strategy needs
+to be fallible, and serialization errors if the cache might persist to
+disk. Use thiserror for derives.

@@ -1,0 +1,8 @@
+Design a structured error type for a web API client that makes HTTP
+requests to a REST API. The client can fail due to: network errors when
+connecting, timeouts waiting for responses, HTTP errors (4xx, 5xx status
+codes), JSON parsing errors when deserializing responses, and validation
+errors when the API returns unexpected data. Use thiserror for derives.
+Each error should include context about what operation failed and relevant
+details. Show the error enum and example usage in a function that handles
+errors.

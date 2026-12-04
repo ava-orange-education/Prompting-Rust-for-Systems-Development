@@ -1,0 +1,11 @@
+Generate a comprehensive test suite for comparing the original [Language]
+implementation and the Rust port. Organize tests by:
+
+1. Core functionality tests: Main code paths and typical use cases
+2. Edge case tests: Boundary conditions, empty inputs, maximum values
+3. Error handling tests: Invalid inputs, resource exhaustion, constraint violations
+4. Behavioral quirk tests: Undocumented behaviors identified during analysis
+
+For each test, show how to run it against both implementations and
+verify equivalent behavior. Note cases where perfect equivalence is
+impossible and explain why.

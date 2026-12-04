@@ -1,0 +1,4 @@
+Now translate this Python function to Rust with these design choices:
+- Consume the input Vec and return a modified Vec (allowing caller to pass ownership)
+- Use retain_mut to handle removal and transformation in a single pass
+- Preserve the original's edge case handling but optimize the algorithm

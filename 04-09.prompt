@@ -1,0 +1,5 @@
+I can make this compile by cloning {value}. Analyze whether cloning is
+appropriate here. Consider: size of {value} (show the struct definition),
+frequency of this operation (in {context}), whether semantics require
+owned data, and whether restructuring would be more idiomatic. If
+restructuring is better, show the restructured design.

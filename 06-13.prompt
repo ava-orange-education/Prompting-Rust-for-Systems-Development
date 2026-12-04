@@ -1,0 +1,4 @@
+Implement two versions of [functionality]: one using only safe Rust,
+another using unsafe for performance. Include criterion benchmarks
+comparing both implementations. Explain what optimizations the unsafe
+version enables.

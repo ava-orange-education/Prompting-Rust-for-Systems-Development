@@ -1,0 +1,7 @@
+Analyze this Python function and describe what it does at a semantic level.
+Don't translate it yet. Instead, explain:
+- What problem it solves
+- Why the in-place modification approach was chosen
+- What the performance characteristics are
+- What invariants it maintains
+- What edge cases it handles

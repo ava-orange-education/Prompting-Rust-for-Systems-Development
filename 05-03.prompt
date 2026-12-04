@@ -1,0 +1,6 @@
+For this configuration API, show three different design approaches: a
+builder pattern that constructs validated configuration, a type-state
+pattern that enforces validation order through types, and a simpler
+approach with a validate() method that returns Result. For each, show
+the types and a usage example. Explain the trade-offs in API complexity,
+compile-time safety, and ergonomics.

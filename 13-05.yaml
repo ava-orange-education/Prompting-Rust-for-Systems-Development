@@ -1,0 +1,35 @@
+rules:
+  - name: "error-handling-completeness"
+    prompt_template: |
+      Review this Rust code change for error handling completeness.
+      Our team standards require:
+      - All errors should use our custom error types (see src/error.rs)
+      - Errors should include context via .context() or .with_context()
+      - Match expressions on Result should handle all cases explicitly
+      - Unwrap and expect are only allowed in tests
+
+      Identify any violations and suggest specific improvements.
+    severity: Error
+    file_patterns: ["src/**/*.rs", "!src/bin/**"]
+
+  - name: "performance-sensitive-allocations"
+    prompt_template: |
+      This code is in a performance-critical path. Review for:
+      - Unnecessary allocations (String::from when &str suffices)
+      - Vec allocations inside loops
+      - Repeated cloning that could be avoided with borrowing
+
+      Only flag issues in the changed code (marked with +).
+    severity: Warning
+    file_patterns: ["src/core/**/*.rs", "src/engine/**/*.rs"]
+
+  - name: "api-documentation"
+    prompt_template: |
+      This file exports public APIs. Verify that:
+      - All public functions have doc comments
+      - Doc comments include examples for non-trivial functions
+      - Examples use our domain types (see examples/common.rs)
+
+      Flag any public items missing documentation.
+    severity: Warning
+    file_patterns: ["src/api/**/*.rs", "src/public/**/*.rs"]

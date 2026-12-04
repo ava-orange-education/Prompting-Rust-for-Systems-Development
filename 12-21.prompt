@@ -1,0 +1,6 @@
+Generate comprehensive unit tests for the ConfigLoader. Tests should verify:
+loading a valid configuration succeeds, required fields missing produces
+appropriate errors, optional fields use defaults when omitted, validation
+rules are enforced, invalid TOML syntax is handled gracefully, and file
+system errors are propagated correctly. Create test fixtures in separate
+files for various configuration scenarios.

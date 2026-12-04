@@ -1,0 +1,3 @@
+We're going with the Redis-backed middleware approach. Help me plan
+the implementation. What components do we need, in what order should
+I build them, and what tests should I write?

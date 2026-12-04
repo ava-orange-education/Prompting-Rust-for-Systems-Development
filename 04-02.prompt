@@ -1,0 +1,5 @@
+This code produces a borrow checker error because items.iter() borrows
+items immutably while items.push() needs a mutable borrow. Explain why
+this violates Rust's rules, then suggest three different idiomatic
+approaches to accomplish the goal of adding items to the vector based
+on a condition during iteration. For each approach, explain the trade-offs.

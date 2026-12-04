@@ -1,0 +1,6 @@
+I profiled my JSON parser and found that 38% of time is spent in
+`String::push` within `parse_string`. Here is the implementation:
+
+[paste parse_string code]
+
+Can you suggest optimizations to reduce string allocation overhead?

@@ -1,0 +1,8 @@
+Analyze all clone() usage in this module and produce a report categorizing
+each call. For each clone, determine whether it is necessary (semantics
+require owned data), avoidable (could use borrowing with lifetime adjustments),
+or optimizable (could use Cow, Arc, or other alternatives). Include specific
+refactoring suggestions for avoidable and optimizable clones, and explain
+the performance impact of each category. Here is the code:
+
+[paste module code]

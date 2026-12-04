@@ -1,0 +1,6 @@
+I benchmarked two implementations and got these Criterion results:
+
+baseline:  time: [185.23 µs 186.04 µs 186.89 µs]
+optimized: time: [162.41 µs 163.87 µs 165.52 µs]
+
+Is this a significant improvement?

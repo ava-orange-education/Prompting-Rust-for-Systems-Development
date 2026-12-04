@@ -1,0 +1,2 @@
+struct Set;
+struct Unset;

@@ -1,0 +1,6 @@
+I need third-party extensions for the analysis pipeline. Extensions are
+written in Rust, built separately, and must not be recompiled when the
+host is. Given that Rust has no stable ABI, compare three approaches:
+extern "C" dynamic loading with repr(C) types only, subprocess with a
+JSON protocol over stdio, and WebAssembly modules. For each, state the
+failure mode when the host's compiler version changes.

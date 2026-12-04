@@ -1,0 +1,9 @@
+I profiled my data parsing code and found that 45% of execution time is spent
+in `parse_record`, with 28% in `allocate_string` calls within `parse_field`.
+Here is the implementation of `parse_record` and `parse_field`:
+
+[paste code]
+
+The input format is line-based CSV with approximately 50 fields per record.
+Can you analyze why string allocation dominates performance and suggest
+optimization strategies?

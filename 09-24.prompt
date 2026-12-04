@@ -1,0 +1,5 @@
+Compare the Pascal menu implementation in local-only/pascal/menus.pas
+with the C++ version in local-only/cpp/menus.cpp. Identify which
+behaviors are consistent across both (essential) and which differ
+(implementation-specific). Then design a Rust menu system that
+preserves the essential behaviors.

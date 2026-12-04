@@ -1,0 +1,5 @@
+Compare the performance of these two approaches: cloning {value} in a
+loop versus restructuring to borrow. Estimate allocation cost for {value}
+based on its structure, estimate loop iteration count in typical usage
+({context}), and calculate the total overhead. Show both approaches
+with benchmarks using criterion.

@@ -1,0 +1,5 @@
+Design a generic caching function that stores results of expensive
+computations. The function should work with any input type and any output
+type, as long as the input is hashable (for cache lookup) and the output
+is cloneable (for returning cached results). Show the function signature
+with appropriate trait bounds and explain why each bound is necessary.

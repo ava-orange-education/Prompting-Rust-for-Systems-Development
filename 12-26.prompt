@@ -1,0 +1,3 @@
+Add path validation to prevent directory traversal, implement size limits on
+configuration file parsing, and sanitize error messages to avoid information
+leakage while preserving debuggability.

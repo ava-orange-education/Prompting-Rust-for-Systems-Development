@@ -1,0 +1,5 @@
+I have an API where {description of state transitions}. Evaluate whether
+type states would improve this API. Consider: how many distinct states
+exist, how complex are transitions between states, would users find the
+API confusing, and could tests catch state errors adequately? Recommend
+whether to use type states and explain the reasoning.

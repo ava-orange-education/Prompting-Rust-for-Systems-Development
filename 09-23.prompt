@@ -1,0 +1,4 @@
+Read the event handling documentation in local-only/docs/events.txt and
+the C++ implementation in local-only/src/event.cpp. Design a Rust event
+system that achieves the same functionality using enums and pattern
+matching instead of inheritance.

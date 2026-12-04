@@ -1,0 +1,3 @@
+Currently the macro generates X. I want it to also support Y, so that
+this input [paste example] generates this output [paste desired code].
+Here's the current implementation [paste code]. What changes are needed?

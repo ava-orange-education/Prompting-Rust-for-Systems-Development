@@ -1,0 +1,5 @@
+Add a cleanup mechanism to remove client buckets that have not been used
+recently. Add a max_idle_time parameter to the constructor. When
+check_and_consume runs, if the bucket's last_refill is older than
+max_idle_time and the bucket is at full capacity (indicating no recent
+use), remove it from the HashMap.

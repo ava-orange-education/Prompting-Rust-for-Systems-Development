@@ -1,0 +1,13 @@
+Implement a fixed-capacity circular buffer that uses unsafe code for performance.
+The implementation must:
+- Use a fixed-size array allocated on the heap
+- Maintain head and tail indices that wrap around
+- Document all safety invariants as comments above unsafe blocks
+- Ensure that reads and writes never access out-of-bounds memory
+- Guarantee that elements are only dropped once when removed
+- Handle the case where the buffer is full or empty correctly
+
+For each unsafe block, document:
+- What invariant must hold for the code to be safe
+- Why the invariant holds at this point in the code
+- What could go wrong if the invariant is violated

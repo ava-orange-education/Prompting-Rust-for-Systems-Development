@@ -1,0 +1,2 @@
+I want to try splitting the ConnectionPool into separate read and write pools.
+This might be a terrible idea. Let's try it and see what happens.

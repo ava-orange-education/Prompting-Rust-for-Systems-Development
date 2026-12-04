@@ -1,0 +1,3 @@
+I am updating the `serde` crate from version 1.0.150 to 1.0.180. Review the
+changelog for breaking changes or significant behavioral changes that might
+affect our serialization code.

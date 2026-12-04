@@ -1,0 +1,4 @@
+This cache implementation only works with String values. Generalize it
+to work with any value type. The cache key is still String (URLs), but
+values should be generic. Show the generic version with appropriate
+trait bounds.

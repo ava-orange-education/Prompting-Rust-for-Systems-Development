@@ -1,0 +1,8 @@
+Write failing integration tests for dependency conflict detection. The tests
+should create temporary projects with conflicting dependency versions,
+run the analyzer, and verify that conflicts are reported correctly.
+
+Test cases:
+1. Two workspace members requiring different major versions of the same crate
+2. Transitive dependency conflicts (A depends on X v1, B depends on Y which depends on X v2)
+3. No conflicts (everything resolves cleanly)

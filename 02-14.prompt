@@ -1,0 +1,7 @@
+I need a token bucket rate limiter for API requests. Create a RateLimiter
+struct that tracks tokens for different client IDs (strings). Each client
+gets a bucket with a maximum capacity and tokens refill at a fixed rate.
+The check_and_consume method takes a client_id and returns a Result
+indicating whether the request is allowed (consuming a token) or rate
+limited. Use std::time for time tracking. The rate limiter should be
+thread-safe for use in an async web server.

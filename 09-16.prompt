@@ -1,0 +1,10 @@
+Compare this 6502 memory management pattern to Rust's ownership model:
+
+[Assembly code showing manual buffer management]
+
+Explain:
+- How does the assembly code track which memory is in use?
+- What invariants must the programmer maintain manually?
+- How would these invariants be expressed in Rust's type system?
+- What bugs could occur if the invariants were violated?
+- How does Rust's borrow checker prevent these bugs automatically?

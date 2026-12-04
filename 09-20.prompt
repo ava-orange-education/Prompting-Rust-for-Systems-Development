@@ -1,0 +1,12 @@
+I am porting this Python data processing pipeline to Rust incrementally.
+For each Python function, I want to:
+1. Create an equivalent Rust implementation
+2. Expose it to Python via PyO3
+3. Generate test cases that verify the Rust version produces identical
+   outputs to the Python version
+
+Start with this function:
+
+[Python code here]
+
+Show the Rust implementation, the PyO3 wrapper, and the test strategy.

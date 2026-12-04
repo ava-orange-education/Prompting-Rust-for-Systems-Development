@@ -1,0 +1,7 @@
+I have a struct that needs to call a method while also passing a mutable
+reference to one of its fields to another function. The compiler rejects
+multiple mutable borrows of self. The design is: a Parser holds configuration
+and needs to parse a token using both the configuration and a cursor to
+the input. How can I restructure this to satisfy the borrow checker?
+Consider splitting the struct, using interior mutability, or redesigning
+the method signatures.

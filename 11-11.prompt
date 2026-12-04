@@ -1,0 +1,4 @@
+This iterator chain processes 100,000 independent items and profiling shows
+it is CPU-bound. Each item transformation takes approximately 50 microseconds.
+Would parallel processing with rayon provide benefit, and if so, how should
+the code change?

@@ -1,0 +1,5 @@
+Write comprehensive tests for the parse_config function. Cover successful
+parsing with valid input, various malformed inputs (missing required fields,
+invalid types, out-of-range values), empty files, and files with unexpected
+extra fields. Use assert_matches for error variants. Each test should be
+focused on a single scenario with a clear name.

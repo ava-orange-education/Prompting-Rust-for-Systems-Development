@@ -1,0 +1,8 @@
+Create a safe Rust wrapper around these FFI bindings. The wrapper should:
+- Be generic over value types
+- Use String for keys instead of C strings
+- Return Result types for operations that can fail
+- Use RAII to ensure the table is destroyed
+- Store values in Box to manage their lifetime
+- Implement proper Drop behavior to clean up values when the table is dropped
+- Convert between Rust types and C void pointers safely

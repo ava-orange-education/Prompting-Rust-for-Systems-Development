@@ -1,0 +1,5 @@
+Create Rust FFI bindings for this C hash table library. Generate the
+extern declarations, define the opaque struct type, and add safety
+comments documenting each function's requirements.
+
+[Include C header]

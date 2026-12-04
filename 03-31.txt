@@ -1,0 +1,7 @@
+9:15 AM - Git commit: "Starting preferences API"
+9:30 AM - First endpoint works (Claude made 4 checkpoints getting here)
+9:31 AM - Git commit: "Add GET /preferences endpoint"
+9:50 AM - Second endpoint breaks everything
+9:51 AM - /rewind to checkpoint from 9:40 (before the break)
+10:10 AM - Second endpoint works (different approach)
+10:11 AM - Git commit: "Add PUT /preferences endpoint"

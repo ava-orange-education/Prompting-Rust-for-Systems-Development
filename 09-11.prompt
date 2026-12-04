@@ -1,0 +1,10 @@
+Analyze this C function and provide:
+
+1. High-level purpose: What problem does this function solve?
+2. Algorithm description: What algorithm or technique does it implement?
+3. Parameter semantics: What does each parameter control?
+4. Side effects: What does it modify and how?
+5. Edge cases: What happens with specific input values?
+6. Similar patterns: What common algorithms or protocols does this resemble?
+
+Provide evidence from the code for each conclusion.

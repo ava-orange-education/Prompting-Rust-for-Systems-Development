@@ -1,0 +1,8 @@
+Implement a human-readable formatter for the dependency graph.
+The output should:
+- Group dependencies by source (workspace members, crates.io, paths, git)
+- Show version requirements and resolved versions when available
+- Highlight conflicts in a visually distinct way
+- Use indentation to show the dependency tree structure
+
+Keep the output concise for projects with many dependencies.

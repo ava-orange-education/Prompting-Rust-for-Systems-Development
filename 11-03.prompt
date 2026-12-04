@@ -1,0 +1,12 @@
+This function appears as a hotspot in profiling, consuming [percentage]% of
+execution time. It runs [frequency description] in [context]. The profiling
+shows time spent in [specific operations from flamegraph]. Here is the
+implementation:
+
+[paste function code]
+
+Analyze this function for performance improvements considering: algorithmic
+complexity, memory allocation patterns, opportunities for vectorization or
+SIMD, iterator chain optimizations, and Rust-specific patterns that enable
+compiler optimizations. The constraints are: [list any API compatibility
+requirements, correctness requirements, or platform targets].

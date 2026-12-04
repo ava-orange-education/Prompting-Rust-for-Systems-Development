@@ -1,0 +1,1 @@
+Extract the formatting logic from DependencyAnalyzer into a separate module.

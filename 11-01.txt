@@ -1,0 +1,4 @@
+parse_record: 45% (823ms)
+  parse_field: 35% (642ms)
+    allocate_string: 28% (513ms)
+  validate_record: 10% (181ms)

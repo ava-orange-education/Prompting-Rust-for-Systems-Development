@@ -1,0 +1,2 @@
+Create a new procedural derive macro crate called `builder-derive` that
+provides a `#[derive(Builder)]` macro.

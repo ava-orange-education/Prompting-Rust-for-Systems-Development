@@ -1,0 +1,4 @@
+The advisory mentions a vulnerability in `smallvec` version 1.7.0, but we do
+not directly depend on smallvec. Use cargo tree output (paste output) to
+identify which of our dependencies uses it and whether updating our direct
+dependencies resolves the issue.
